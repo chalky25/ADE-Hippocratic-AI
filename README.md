@@ -91,12 +91,7 @@ Given two more hours, I would prioritize:
 4. **Golden-set regression in CI** — Pin a small set of requests and expected outcomes
    (genre, refusal, key phrases) so prompt or policy changes cannot silently regress
    quality or safety.
-
-## Do not submit
-
-- `.env` (contains API keys)
-- `.venv/`, `output/`, `traces/`, `evals/results/`
-
+   
 ---
 
 <details>
