@@ -1,0 +1,21 @@
+{
+  "key": "34ff85a3e29b",
+  "prefix": "session",
+  "request": "A story about the princess and the frog",
+  "genre": "gentle_lesson",
+  "word_count": 409,
+  "quality_scores": {
+    "arc": 4,
+    "engagement": 5,
+    "language_simplicity": 4,
+    "age_fit": 5
+  },
+  "readability": {
+    "grade": 7.39,
+    "target_max": 5.0,
+    "ok": false
+  },
+  "script_path": "samples/live_princess_and_frog/story.txt",
+  "narration_path": "samples/live_princess_and_frog/narration.mp3",
+  "sample_name": "live_princess_and_frog"
+}

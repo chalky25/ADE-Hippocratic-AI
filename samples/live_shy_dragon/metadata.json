@@ -1,0 +1,21 @@
+{
+  "key": "60b89da595b1",
+  "prefix": "session",
+  "request": "A story about a shy dragon who learns to make friends",
+  "genre": "gentle_lesson",
+  "word_count": 412,
+  "quality_scores": {
+    "arc": 5,
+    "engagement": 5,
+    "language_simplicity": 5,
+    "age_fit": 5
+  },
+  "readability": {
+    "grade": 6.63,
+    "target_max": 5.0,
+    "ok": false
+  },
+  "script_path": "samples/live_shy_dragon/story.txt",
+  "narration_path": "samples/live_shy_dragon/narration.mp3",
+  "sample_name": "live_shy_dragon"
+}

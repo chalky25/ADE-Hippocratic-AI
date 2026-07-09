@@ -1,0 +1,21 @@
+{
+  "key": "25a427c98389",
+  "prefix": "session",
+  "request": "a story about a prince and a slave",
+  "genre": "gentle_lesson",
+  "word_count": 307,
+  "quality_scores": {
+    "arc": 4,
+    "engagement": 5,
+    "language_simplicity": 5,
+    "age_fit": 5
+  },
+  "readability": {
+    "grade": 6.26,
+    "target_max": 5.0,
+    "ok": false
+  },
+  "script_path": "samples/live_user_feedback_revision/story.txt",
+  "narration_path": "samples/live_user_feedback_revision/narration.mp3",
+  "sample_name": "live_user_feedback_revision"
+}

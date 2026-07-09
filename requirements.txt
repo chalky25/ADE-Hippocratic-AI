@@ -1,0 +1,16 @@
+# Pinned to the 0.x line so the legacy openai.ChatCompletion / openai.Moderation
+# APIs used in this project keep working (see main.py skeleton + DESIGN.md).
+openai<1.0
+
+# Loads OPENAI_API_KEY from a local .env (never committed).
+python-dotenv>=1.0.0
+
+# Safety policy is data, not code -> loaded from safety_policy.yaml.
+pyyaml>=6.0
+
+# TTS narration hits Deepgram's /v1/speak (Aura) endpoint directly over HTTP,
+# independent of the pinned openai SDK version. Needs DEEPGRAM_API_KEY in .env.
+requests>=2.31.0
+
+# Offline unit tests (no API keys required).
+pytest>=7.0

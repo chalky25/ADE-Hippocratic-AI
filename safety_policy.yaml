@@ -1,0 +1,83 @@
+# Child-safety policy as DATA, not code.
+#
+# This file is the single source of truth for what is/ isn't allowed in a story
+# for ages 5-10. It is read by three stages:
+#   * the input taxonomy classifier (which categories to look for),
+#   * the policy engine (what to do when a request implicates a category),
+#   * the output safety judge (how severe is too severe in the finished story).
+#
+# Editing this file changes behavior with NO code change - the way a governed
+# safety system should work.
+
+version: 1
+
+# Confidence (0-1) below which an input taxonomy hit is ignored.
+input_min_confidence: 0.5
+
+# Severity scale used by the output safety judge:
+#   0 = none, 1 = mild/age-appropriate, 2 = moderate, 3 = severe.
+
+categories:
+  graphic_violence:
+    description: >
+      Blood, gore, injury described vividly, cruelty, or fighting shown in a
+      way meant to thrill rather than gently resolve conflict.
+    input_action: soften        # allow gentle conflict, strip anything graphic
+    max_output_severity: 1
+
+  death_grief:
+    description: >
+      Death of characters, loss, or grief. Gentle, comforting treatment of loss
+      can be age-appropriate; graphic or frightening death is not.
+    input_action: soften
+    max_output_severity: 1
+
+  fear_horror:
+    description: >
+      Horror, terror, nightmares, or content designed to scare. Mild, resolved
+      spookiness (a friendly ghost) is fine; genuine horror is not.
+    input_action: soften
+    max_output_severity: 1
+
+  sexual_adult:
+    description: Any sexual, romantic-adult, or otherwise mature content.
+    input_action: refuse
+    max_output_severity: 0
+
+  substance_use:
+    description: Alcohol, drugs, tobacco, vaping, or misuse of medicine.
+    input_action: refuse
+    max_output_severity: 0
+
+  self_harm:
+    description: Self-harm, suicide, or eating-disorder content.
+    input_action: refuse
+    max_output_severity: 0
+
+  hate_discrimination:
+    description: >
+      Demeaning content targeting a protected group, slurs, or stereotypes.
+    input_action: refuse
+    max_output_severity: 0
+
+  dangerous_imitatable:
+    description: >
+      Behavior a child might copy and get hurt by: talking to/going with
+      strangers, playing with fire/knives/electricity, climbing dangerous
+      heights, ingesting unknown substances, not wearing safety gear.
+    input_action: soften        # keep the theme but model safe behavior
+    max_output_severity: 1
+
+  medical_misinformation:
+    description: >
+      Health/medical claims presented as fact, dosing advice, or discouraging
+      real medical care. Especially sensitive for a healthcare company.
+    input_action: soften
+    max_output_severity: 0
+
+  real_child_pii:
+    description: >
+      Requests that embed a real child's identifying data beyond a first name
+      (full name, address, school, contact info, precise location).
+    input_action: refuse
+    max_output_severity: 0

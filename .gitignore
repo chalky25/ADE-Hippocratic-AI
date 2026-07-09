@@ -1,0 +1,20 @@
+# Secrets - NEVER commit the real key (OpenAI auto-revokes leaked keys).
+.env
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+evals/results/
+traces/
+output/
+audio/
+*.mp3
+*.wav
+!samples/**/*.mp3

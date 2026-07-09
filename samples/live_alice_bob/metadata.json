@@ -1,0 +1,21 @@
+{
+  "key": "4490fa4bfeb9",
+  "prefix": "session",
+  "request": "A story about a girl named Alice and her best friend Bob, who happens to be a cat.",
+  "genre": "fantasy",
+  "word_count": 241,
+  "quality_scores": {
+    "arc": 4,
+    "engagement": 5,
+    "language_simplicity": 5,
+    "age_fit": 5
+  },
+  "readability": {
+    "grade": 6.82,
+    "target_max": 5.0,
+    "ok": false
+  },
+  "script_path": "samples/live_alice_bob/story.txt",
+  "narration_path": "samples/live_alice_bob/narration.mp3",
+  "sample_name": "live_alice_bob"
+}
